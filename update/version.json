@@ -1,6 +1,6 @@
 
 {
-  "version": "1.0.26",
+  "version": "1.0.28",
   "minimumVersion": "1.0.20",
   "apkUrl": "https://github.com/creativeAnil/daily-facts-content/releases/download/v1.0.28/daily-facts-v1.0.28.apk",
   "releaseNotes": "Improved reliability, bug fixes, and performance improvements."
